@@ -361,6 +361,29 @@
 
         // === DATA BARU SGP POOLS 2026 ===
         const initialData = [
+            { date: "31/08/26", number: "9042" },
+            { date: "30/08/26", number: "9238" },
+            { date: "29/08/26", number: "0363" },
+            { date: "27/08/26", number: "3216" },
+            { date: "26/08/26", number: "1564" },
+            { date: "24/08/26", number: "8713" },
+            { date: "23/08/26", number: "9675" },
+            { date: "22/08/26", number: "3001" },
+            { date: "20/08/26", number: "7269" },
+            { date: "19/08/26", number: "4478" },
+            { date: "17/08/26", number: "8754" },
+            { date: "16/08/26", number: "6149" },
+            { date: "15/08/26", number: "6714" },
+            { date: "13/08/26", number: "3200" },
+            { date: "12/08/26", number: "2375" },
+            { date: "10/08/26", number: "3525" },
+            { date: "09/08/26", number: "7137" },
+            { date: "08/08/26", number: "5102" },
+            { date: "07/08/26", number: "7907" },
+            { date: "05/08/26", number: "0715" },
+            { date: "03/08/26", number: "9120" },
+            { date: "02/08/26", number: "3052" },
+            { date: "01/08/26", number: "5964" },
             { date: "30/07/26", number: "3396" },
             { date: "29/07/26", number: "8813" },
             { date: "27/07/26", number: "3064" },
@@ -704,7 +727,7 @@
             let text = 'Data SGP Pools 2026\n\nTanggal\tNomor\n';
 
             savedData.forEach(item => {
-                text += `${item.date}\t${item.number}\n`;
+                text += `\( {item.date}\t \){item.number}\n`;
             });
 
             const blob = new Blob([text], { type: 'text/plain' });
@@ -721,7 +744,7 @@
             let csv = 'Tanggal,Nomor\n';
 
             savedData.forEach(item => {
-                csv += `${item.date},${item.number}\n`;
+                csv += `\( {item.date}, \){item.number}\n`;
             });
 
             const blob = new Blob([csv], { type: 'text/csv' });
